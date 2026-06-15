@@ -1,0 +1,147 @@
+:root {
+  color-scheme: dark light;
+  --bg: #0f1412;
+  --card: #1a221e;
+  --accent: #2e7d32;
+  --text: #e8f5e9;
+  --muted: #a5d6a7;
+  font-family: system-ui, "Segoe UI", Roboto, sans-serif;
+}
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  line-height: 1.5;
+}
+
+#app {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 24px 16px 48px;
+}
+
+.hero h1 {
+  margin: 0 0 8px;
+  font-size: 1.75rem;
+}
+.tag {
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: var(--muted);
+  vertical-align: middle;
+}
+.sub {
+  margin: 0;
+  color: #c8e6c9;
+  font-size: 0.95rem;
+}
+
+.panel {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin: 20px 0;
+}
+
+.btn {
+  display: inline-block;
+  padding: 10px 16px;
+  border-radius: 10px;
+  border: none;
+  background: var(--accent);
+  color: #fff;
+  font-weight: 600;
+  cursor: pointer;
+  font-size: 0.95rem;
+}
+.btn.secondary {
+  background: #37474f;
+}
+.btn:hover {
+  filter: brightness(1.08);
+}
+
+.toolbar {
+  margin-bottom: 16px;
+}
+
+.status {
+  min-height: 1.5em;
+  color: var(--muted);
+  font-size: 0.9rem;
+}
+
+.results {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.empty {
+  color: var(--muted);
+}
+
+.card {
+  display: grid;
+  grid-template-columns: 120px 1fr;
+  gap: 14px;
+  background: var(--card);
+  border-radius: 14px;
+  padding: 14px;
+  border: 1px solid #2e4036;
+}
+
+.thumb img {
+  width: 100%;
+  height: auto;
+  border-radius: 8px;
+  object-fit: cover;
+  aspect-ratio: 3 / 4;
+}
+
+.fields label {
+  display: block;
+  font-size: 0.8rem;
+  color: var(--muted);
+  margin-top: 8px;
+}
+.fields input {
+  width: 100%;
+  margin-top: 4px;
+  padding: 8px 10px;
+  border-radius: 8px;
+  border: 1px solid #455a64;
+  background: #0d1210;
+  color: var(--text);
+  box-sizing: border-box;
+}
+
+.meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  font-size: 0.78rem;
+  color: var(--muted);
+}
+.conf {
+  color: #81c784;
+}
+.dup {
+  color: #ffb74d;
+}
+
+.snippet {
+  margin: 10px 0 0;
+  font-size: 0.75rem;
+  white-space: pre-wrap;
+  color: #b0bec5;
+  max-height: 120px;
+  overflow: auto;
+}
+
+@media (max-width: 600px) {
+  .card {
+    grid-template-columns: 1fr;
+  }
+}
